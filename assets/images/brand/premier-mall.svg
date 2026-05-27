@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 100" width="220" height="100">
+  <rect width="220" height="100" rx="12" fill="#ffffff"/>
+  <rect x="12" y="12" width="76" height="76" rx="10" fill="#1a237e"/>
+  <text x="50" y="46" font-family="Arial Black, sans-serif" font-size="22" font-weight="900" fill="#FFD700" text-anchor="middle">PM</text>
+  <rect x="22" y="56" width="56" height="4" rx="2" fill="#FFD700" opacity="0.5"/>
+  <text x="50" y="76" font-family="Arial, sans-serif" font-size="7" fill="#aac" text-anchor="middle" letter-spacing="1">PREMIER</text>
+  <text x="142" y="36" font-family="Arial Black, sans-serif" font-size="15" font-weight="900" fill="#1a237e" text-anchor="middle">PREMIER</text>
+  <text x="142" y="54" font-family="Arial Black, sans-serif" font-size="15" font-weight="900" fill="#1a237e" text-anchor="middle">MALL</text>
+  <rect x="100" y="60" width="84" height="2" rx="1" fill="#FFD700"/>
+  <text x="142" y="76" font-family="Arial, sans-serif" font-size="9" fill="#555" text-anchor="middle" letter-spacing="1">GAMING AREA</text>
+</svg>
